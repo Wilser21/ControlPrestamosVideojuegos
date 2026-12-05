@@ -1,0 +1,14 @@
+C:\Users\Admin\ControlPrestamosVideojuegos\bin\Debug\net10.0\ControlPrestamosVideojuegos.exe
+C:\Users\Admin\ControlPrestamosVideojuegos\bin\Debug\net10.0\ControlPrestamosVideojuegos.deps.json
+C:\Users\Admin\ControlPrestamosVideojuegos\bin\Debug\net10.0\ControlPrestamosVideojuegos.runtimeconfig.json
+C:\Users\Admin\ControlPrestamosVideojuegos\bin\Debug\net10.0\ControlPrestamosVideojuegos.dll
+C:\Users\Admin\ControlPrestamosVideojuegos\bin\Debug\net10.0\ControlPrestamosVideojuegos.pdb
+C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\ControlPrestamosVideojuegos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\ControlPrestamosVideojuegos.AssemblyInfoInputs.cache
+C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\ControlPrestamosVideojuegos.AssemblyInfo.cs
+C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\ControlPrestamosVideojuegos.csproj.CoreCompileInputs.cache
+C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\ControlPrestamosVideojuegos.dll
+C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\refint\ControlPrestamosVideojuegos.dll
+C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\ControlPrestamosVideojuegos.pdb
+C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\ControlPrestamosVideojuegos.genruntimeconfig.cache
+C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\ref\ControlPrestamosVideojuegos.dll
