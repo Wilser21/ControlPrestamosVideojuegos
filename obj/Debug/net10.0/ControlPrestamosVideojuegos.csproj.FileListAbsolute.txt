@@ -12,3 +12,4 @@ C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\refint\ControlPrest
 C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\ControlPrestamosVideojuegos.pdb
 C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\ControlPrestamosVideojuegos.genruntimeconfig.cache
 C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\ref\ControlPrestamosVideojuegos.dll
+C:\Users\Admin\ControlPrestamosVideojuegos\obj\Debug\net10.0\ControlPrestamosVideojuegos.sourcelink.json
