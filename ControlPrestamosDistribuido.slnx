@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Prestamos.API/Prestamos.API.csproj" />
+  <Project Path="Prestamos.Consola/Prestamos.Consola.csproj" />
+  <Project Path="Prestamos.Shared/Prestamos.Shared.csproj" />
+</Solution>
